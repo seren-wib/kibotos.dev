@@ -1,19 +1,19 @@
-## ADR-001 <decision>
+## ADR-001 {결정}
 
-- Status: Accepted, YYYY-MM-DD (<개발자 결정 | 협의 결정 | <model> 결정, 개발자 위임 | <model> 제안, 협의 전>)
+- 상태: {승인 | 제안 | ADR-0NN으로 대체}
 
-### Context
+### 배경
 
-<문제와 제약. 관련 requirement ID.>
+{문제와 제약. 관련 요구사항 ID.}
 
-### Decision
+### 결정
 
-<결정 한두 문장.>
+{결정 한두 문장.}
 
-### Alternatives
+### 대안
 
-- <안>: <탈락 이유>.
+- {안}: {탈락 이유}.
 
-### Consequences
+### 결과
 
-<scalability, maintainability, dependency, testability, 비용 중 채택 이유와 감수하는 비용. Proposed면 지금 결정하지 않는 이유와 재검토 조건.>
+{확장성, 유지보수성, 의존성, 시험 용이성, 비용 중 채택 이유와 감수하는 비용. 상태가 제안이면 지금 결정하지 않는 이유와 재검토 조건.}
